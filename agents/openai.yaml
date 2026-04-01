@@ -1,0 +1,4 @@
+interface:
+  display_name: "Douyin Downloader"
+  short_description: "Save a Douyin video to local disk"
+  default_prompt: "Download this Douyin video to local disk and tell me where it was saved."
